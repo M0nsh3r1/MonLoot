@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.5
+- Long checkbox labels in the settings are no longer cut off. Screenshots updated.
+
 ## 1.0.4
 - Fade out after the hide time, with a slider (1 to 10 s, default 5). Mouse over the window brings it back and restarts the timer. Hide Time default is now 30 s.
 - Bonus roll loot (Seal of Broken Fate): silver border, flash and coin for your own, greyed out with `Not tradeable` for others, checkbox to hide it. A late bonus report marks an already added row.

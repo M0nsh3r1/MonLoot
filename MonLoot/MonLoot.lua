@@ -632,7 +632,7 @@ end
 local function buildOptions()
   local sw, sh = math.floor(UIParent:GetWidth()), math.floor(UIParent:GetHeight())
   local function tog(key, name, desc, order, after)
-    return {type = "toggle", name = name, desc = desc, order = order,
+    return {type = "toggle", name = name, desc = desc, order = order, width = (#name > 22) and "full" or nil,
             get = function() return db[key] end,
             set = function(_, v) db[key] = v; if after then after() end end}
   end
@@ -708,7 +708,7 @@ local function buildOptions()
                get = function() return db.y end, set = function(_, v) db.y = v; applyPos() end},
           scale = {type = "range", name = "Scale", order = 3, min = 0.5, max = 2, step = 0.05, width = "double",
                    get = function() return db.scale end, set = function(_, v) db.scale = v; applyPos() end},
-          unlock = {type = "toggle", name = "Unlock anchor (drag with left mouse)", order = 4,
+          unlock = {type = "toggle", name = "Unlock anchor (drag with left mouse)", order = 4, width = "full",
                     get = function() return db.unlocked end,
                     set = function(_, v) db.unlocked = v; f.anchorTex:SetShown(v); if v then showWindow(); f.lastActivity = GetTime() end end},
           reset = {type = "execute", name = "Reset position", order = 5,

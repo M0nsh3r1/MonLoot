@@ -2,7 +2,7 @@
 ## Title: Mon Loot
 ## Notes: Loot window for Mythic+ keys, raids, dungeons: who got what, ilvl, stats, whisper button. by Monsheri
 ## Author: Monsheri
-## Version: 1.0.4
+## Version: 1.0.5
 ## SavedVariables: MonLootDB
 ## OptionalDeps: ElvUI
 

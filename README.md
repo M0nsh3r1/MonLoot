@@ -4,7 +4,9 @@
 
 Why: the default UI only shows your own loot, and the chat line has no item level and no stats and scrolls away. Here the whole group's loot is in one list with a title like `Court of Stars +25 timed (+2)`, and you can see at a glance what is an upgrade for you.
 
-Version 1.0.4 · Interface 70300 · ElvUI optional · by Monsheri
+Version 1.0.5 · Interface 70300 · ElvUI optional · by Monsheri
+
+![Mon Loot window](docs/screenshots/window.png)
 
 ## Install
 Copy the `MonLoot` folder into `World of Warcraft\Interface\AddOns` and restart the game.
@@ -60,6 +62,13 @@ Copy the `MonLoot` folder into `World of Warcraft\Interface\AddOns` and restart 
 
 **Look**
 - Uses ElvUI skins and fonts when ElvUI is loaded, plain Blizzard frames otherwise.
+
+## Settings
+| General | Loot |
+| --- | --- |
+| ![General](docs/screenshots/settings-general.png) | ![Loot](docs/screenshots/settings-loot.png) |
+| **Whisper** | **Window** |
+| ![Whisper](docs/screenshots/settings-whisper.png) | ![Window](docs/screenshots/settings-window.png) |
 
 ## Commands
 `/monloot` (or `/mloot`) without arguments prints this list in chat.
