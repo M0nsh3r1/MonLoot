@@ -1,0 +1,14 @@
+## Interface: 70300
+## Title: Mon Loot
+## Notes: Loot window for Mythic+ keys, raids, dungeons: who got what, ilvl, stats, whisper button. by Monsheri
+## Author: Monsheri
+## Version: 1.0.4
+## SavedVariables: MonLootDB
+## OptionalDeps: ElvUI
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\AceGUI-3.0\AceGUI-3.0.xml
+Libs\AceConfig-3.0\AceConfig-3.0.xml
+
+MonLoot.lua
